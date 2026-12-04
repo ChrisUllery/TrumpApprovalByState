@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-12-02",
-  "retrieved_at_utc": "2026-12-03T13:00:49.160364+00:00",
+  "report_date": "2026-12-03",
+  "retrieved_at_utc": "2026-12-04T13:00:48.017083+00:00",
   "groups": {
     "net": {
       "approve": 34.0,
@@ -12,8 +12,8 @@
       "source_url": "https://civiqs.com/results/approve_president_trump_2025?uncertainty=true&zoomIn=true&annotations=true"
     },
     "republican": {
-      "approve": 77.0,
-      "approve_display": "77%",
+      "approve": 78.0,
+      "approve_display": "78%",
       "disapprove": 11.0,
       "disapprove_display": "11%",
       "neither": 12.0,
