@@ -1,23 +1,23 @@
 {
-  "report_date": "2026-12-12",
-  "retrieved_at_utc": "2026-12-13T13:00:49.667245+00:00",
+  "report_date": "2026-12-14",
+  "retrieved_at_utc": "2026-12-15T13:00:48.436921+00:00",
   "groups": {
     "net": {
       "approve": 33.0,
       "approve_display": "33%",
-      "disapprove": 59.0,
-      "disapprove_display": "59%",
+      "disapprove": 60.0,
+      "disapprove_display": "60%",
       "neither": 7.0,
       "neither_display": "7%",
       "source_url": "https://civiqs.com/results/approve_president_trump_2025?uncertainty=true&zoomIn=true&annotations=true"
     },
     "republican": {
-      "approve": 76.0,
-      "approve_display": "76%",
+      "approve": 75.0,
+      "approve_display": "75%",
       "disapprove": 12.0,
       "disapprove_display": "12%",
-      "neither": 12.0,
-      "neither_display": "12%",
+      "neither": 13.0,
+      "neither_display": "13%",
       "source_url": "https://civiqs.com/results/approve_president_trump_2025?uncertainty=true&zoomIn=true&annotations=true&party=Republican"
     },
     "democratic": {
